@@ -126,7 +126,8 @@ Using Docker or Singularity/Apptainer
 .. note::
     Container support is experimental. We recommend installing via pip for most use cases.
 
-Docker images are available for stable versions (except v0.0.1).
+Docker images are available for stable versions (except v0.0.1) and, from v0.1.1rc2 on,
+also for pre-releases. The ``latest`` tag points to the latest stable version.
 
 .. image:: https://img.shields.io/badge/docker-amnsbr/cubnm-blue.svg?logo=docker
   :target: https://hub.docker.com/r/amnsbr/cubnm

@@ -36,7 +36,8 @@ def load_sc(
         - ``'length'``: SC tracts length
 
     parc: :obj:`str`
-        Parcellation. Currently only ``'schaefer-100'`` is supported.
+        Parcellation (``'aparc'``, ``'schaefer-100'``, ``'schaefer-200'``,
+        or ``'schaefer-400'``).
     sub: :obj:`str`
         Subject or group ID. Two subjects and two group-averaged 
         matrices are currently included:
@@ -83,7 +84,8 @@ def load_bold(parc="schaefer-100", sub="100206", ses="REST1_LR"):
     Parameters
     --------
     parc: :obj:`str`
-        Parcellation. Currently only ``'schaefer-100'`` is available.
+        Parcellation (``'aparc'``, ``'schaefer-100'``, ``'schaefer-200'``,
+        or ``'schaefer-400'``).
     sub: :obj:`str`
         Subject ID. Currently two subjects are included:
 
@@ -125,7 +127,8 @@ def load_fc(
     Parameters
     --------
     parc: :obj:`str`
-        Parcellation. Currently only ``'schaefer-100'`` is available.
+        Parcellation (``'aparc'``, ``'schaefer-100'``, ``'schaefer-200'``,
+        or ``'schaefer-400'``).
     sub: :obj:`str`
         Subject or group ID. Two subjects and two group-averaged 
         matrices are currently included:
@@ -205,7 +208,8 @@ def load_fcd(
     Parameters
     --------
     parc: :obj:`str`
-        Parcellation. Currently only ``'schaefer-100'`` is available.
+        Parcellation (``'aparc'``, ``'schaefer-100'``, ``'schaefer-200'``,
+        or ``'schaefer-400'``).
     sub: :obj:`str`
         Subject or group ID. Two subjects and two group-averaged 
         matrices are currently included:
