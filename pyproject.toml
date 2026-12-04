@@ -10,17 +10,17 @@ requires = [
 name = "cubnm"
 license = {file = "LICENSE"}
 dependencies = [
-    "numpy>=1.20",
+    "numpy>=1.20,<2.5",
     "scipy",
     "pandas",
-    "pymoo>=0.6.1",
+    "pymoo==0.6.2",
     "cma>=3.4",
     "tabulate",
     "matplotlib",
     "seaborn",
     "tqdm"
 ]
-requires-python = ">=3.7"
+requires-python = ">=3.10"
 description = "A toolbox for brain network modeling on GPUs "
 readme = "README.rst"
 authors = [

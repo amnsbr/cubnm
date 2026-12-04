@@ -95,7 +95,7 @@ and use Docker/Singularity containers, see the
 System requirements
 -------------------
 * Linux or Windows Subsystem for Linux (WSL) on x86-64 architecture
-* Python >= 3.7
+* Python >= 3.10
 
 For GPU functionality:
 

@@ -284,6 +284,8 @@ class build_ext_gsl_cuda(build_ext):
                 print(f"Return Code: {result.returncode}")
                 if result.stderr:
                     print(f"Standard Error:\n{result.stderr}")
+                if result.returncode != 0:
+                    raise RuntimeError(f"GPU code compilation failed: {command}")
         # Continue with Python extension build
         # add libgsl.a and libgslcblas.a to the compiler objects for
         # their explicit linking

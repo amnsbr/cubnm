@@ -169,3 +169,8 @@ docs/tutorials/micapipe_MICs_v1.1.zip
 docs/tutorials/*.pkl.gz
 examples/*/
 logs/*
+# cuBNM in-tree build intermediates
+src/ext/_bnm.cu
+src/ext/_bnm.o
+src/ext/_bnm_linked.o
+src/ext/libbnm.a
